@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.AspNetCore.Identity.UI.UIFrameworkAttribute("Bootstrap5")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("CourseHub")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d1c0dc5160a298d22f279fe8783328520e50074a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6018775fe993b779b05805e7a9b9d3866716bb2f")]
 [assembly: System.Reflection.AssemblyProductAttribute("CourseHub")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CourseHub")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
