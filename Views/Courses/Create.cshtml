@@ -1,0 +1,108 @@
+@model CourseHub.Models.Course
+
+@{
+    ViewData["Title"] = "Add Course";
+}
+
+<div class="container mt-4 fade-up">
+
+    <div class="card shadow-lg">
+
+        <div class="card-header bg-primary text-white">
+
+            <h2 class="mb-0">
+                📚 Add New Course
+            </h2>
+
+        </div>
+
+        <div class="card-body p-4">
+
+            <form asp-action="Create">
+
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                <div class="mb-3">
+
+                    <label asp-for="CourseCode" class="form-label fw-bold"></label>
+
+                    <input asp-for="CourseCode" class="form-control" placeholder="CPAN-219" />
+
+                    <span asp-validation-for="CourseCode" class="text-danger"></span>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label asp-for="CourseName" class="form-label fw-bold"></label>
+
+                    <input asp-for="CourseName" class="form-control" placeholder="Web Programming" />
+
+                    <span asp-validation-for="CourseName" class="text-danger"></span>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label asp-for="Instructor" class="form-label fw-bold"></label>
+
+                    <input asp-for="Instructor" class="form-control" placeholder="John Smith" />
+
+                    <span asp-validation-for="Instructor" class="text-danger"></span>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label asp-for="Semester" class="form-label fw-bold"></label>
+
+                    <input asp-for="Semester" class="form-control" placeholder="Fall 2026" />
+
+                    <span asp-validation-for="Semester" class="text-danger"></span>
+
+                </div>
+
+                <div class="mb-4">
+
+                    <label asp-for="Description" class="form-label fw-bold"></label>
+
+                    <textarea asp-for="Description"
+                              class="form-control"
+                              rows="4"
+                              placeholder="Enter a short course description..."></textarea>
+
+                    <span asp-validation-for="Description" class="text-danger"></span>
+
+                </div>
+
+                <div class="d-flex justify-content-between">
+
+                    <a asp-action="Index"
+                       class="btn btn-secondary btn-lg">
+
+                        ← Back
+
+                    </a>
+
+                    <button type="submit"
+                            class="btn btn-primary btn-lg">
+
+                        💾 Save Course
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts{
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

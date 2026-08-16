@@ -9,14 +9,12 @@ public class Assignment
     [Required]
     public string Title { get; set; } = "";
 
-    public string Description { get; set; } = "";
+    public string? Description { get; set; }
 
     [DataType(DataType.Date)]
     public DateTime DueDate { get; set; }
 
-    public bool Completed { get; set; }
-
-    public string Priority { get; set; } = "Medium";
+    public bool IsCompleted { get; set; }
 
     public int CourseId { get; set; }
 

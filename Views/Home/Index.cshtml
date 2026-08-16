@@ -1,8 +1,228 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="container mt-5 fade-up">
+
+    <!-- Hero Section -->
+    <div class="p-5 mb-5 bg-primary text-white rounded-4 shadow-lg">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-8">
+
+                <h1 class="display-3 fw-bold">
+                    🎓 CourseHub
+                </h1>
+
+                <p class="lead mt-4">
+
+                    Organize your courses, assignments, and deadlines in one
+                    easy-to-use platform built with ASP.NET MVC.
+
+                </p>
+
+                <div class="mt-4">
+
+                    <a asp-controller="Dashboard"
+                       asp-action="Index"
+                       class="btn btn-light btn-lg me-3">
+
+                        📊 Dashboard
+
+                    </a>
+
+                    <a asp-controller="Courses"
+                       asp-action="Index"
+                       class="btn btn-outline-light btn-lg">
+
+                        📚 View Courses
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 text-center">
+
+                <div style="font-size:130px;">
+                    🎓
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Features -->
+
+    <div class="text-center mb-5">
+
+        <h2 class="fw-bold">
+
+            Everything You Need
+
+        </h2>
+
+        <p class="text-muted">
+
+            CourseHub helps students stay organized throughout the semester.
+
+        </p>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="card shadow-lg h-100">
+
+                <div class="card-body text-center">
+
+                    <div class="display-4">
+                        📚
+                    </div>
+
+                    <h3 class="mt-3">
+
+                        Courses
+
+                    </h3>
+
+                    <p>
+
+                        Create, edit, view and manage all of your courses in one
+                        place.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow-lg h-100">
+
+                <div class="card-body text-center">
+
+                    <div class="display-4">
+                        📝
+                    </div>
+
+                    <h3 class="mt-3">
+
+                        Assignments
+
+                    </h3>
+
+                    <p>
+
+                        Track assignments, due dates and completion status
+                        throughout the semester.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow-lg h-100">
+
+                <div class="card-body text-center">
+
+                    <div class="display-4">
+                        📊
+                    </div>
+
+                    <h3 class="mt-3">
+
+                        Dashboard
+
+                    </h3>
+
+                    <p>
+
+                        Instantly view your academic progress with real-time
+                        statistics.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Why CourseHub -->
+
+    <div class="card shadow-lg mt-5">
+
+        <div class="card-body p-5">
+
+            <h2 class="text-center fw-bold mb-4">
+
+                Why CourseHub?
+
+            </h2>
+
+            <div class="row">
+
+                <div class="col-md-6">
+
+                    <ul class="list-group list-group-flush">
+
+                        <li class="list-group-item">
+                            ✅ Secure Login System
+                        </li>
+
+                        <li class="list-group-item">
+                            ✅ Course Management
+                        </li>
+
+                        <li class="list-group-item">
+                            ✅ Assignment Tracking
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <ul class="list-group list-group-flush">
+
+                        <li class="list-group-item">
+                            ✅ Dashboard Statistics
+                        </li>
+
+                        <li class="list-group-item">
+                            ✅ Search & Filtering
+                        </li>
+
+                        <li class="list-group-item">
+                            ✅ Responsive Bootstrap Design
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </div>

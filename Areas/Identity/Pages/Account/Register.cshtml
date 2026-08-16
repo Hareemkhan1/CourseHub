@@ -1,0 +1,113 @@
+﻿@page
+@model RegisterModel
+
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-6 col-lg-5">
+
+            <div class="card shadow-lg border-0">
+
+                <div class="card-header bg-success text-white text-center py-4">
+
+                    <h2 class="mb-1">
+                        🎓 CourseHub
+                    </h2>
+
+                    <p class="mb-0">
+                        Create Your Account
+                    </p>
+
+                </div>
+
+                <div class="card-body p-4">
+
+                    <form method="post">
+
+                        <div asp-validation-summary="ModelOnly"
+                             class="alert alert-danger">
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label asp-for="Input.Email"
+                                   class="form-label fw-bold"></label>
+
+                            <input asp-for="Input.Email"
+                                   class="form-control form-control-lg"
+                                   placeholder="Email Address" />
+
+                            <span asp-validation-for="Input.Email"
+                                  class="text-danger"></span>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label asp-for="Input.Password"
+                                   class="form-label fw-bold"></label>
+
+                            <input asp-for="Input.Password"
+                                   class="form-control form-control-lg"
+                                   placeholder="Password" />
+
+                            <span asp-validation-for="Input.Password"
+                                  class="text-danger"></span>
+
+                        </div>
+
+                        <div class="mb-4">
+
+                            <label asp-for="Input.ConfirmPassword"
+                                   class="form-label fw-bold"></label>
+
+                            <input asp-for="Input.ConfirmPassword"
+                                   class="form-control form-control-lg"
+                                   placeholder="Confirm Password" />
+
+                            <span asp-validation-for="Input.ConfirmPassword"
+                                  class="text-danger"></span>
+
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-success btn-lg w-100">
+
+                            🚀 Create Account
+
+                        </button>
+
+                    </form>
+
+                    <hr />
+
+                    <div class="text-center">
+
+                        <a asp-page="./Login">
+
+                            Already have an account? Login
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts{
+
+    <partial name="_ValidationScriptsPartial" />
+
+}

@@ -1,0 +1,131 @@
+@model CourseHub.Models.Course
+
+@{
+    ViewData["Title"] = "Course Details";
+}
+
+<div class="container mt-4 fade-up">
+
+    <div class="card shadow-lg">
+
+        <div class="card-header bg-info text-white">
+
+            <h2 class="mb-0">
+                👁 Course Details
+            </h2>
+
+        </div>
+
+        <div class="card-body">
+
+            <div class="text-center mb-4">
+
+                <h2 class="fw-bold">
+                    @Model.CourseName
+                </h2>
+
+                <span class="badge bg-dark fs-6">
+                    @Model.CourseCode
+                </span>
+
+            </div>
+
+            <div class="row">
+
+                <div class="col-md-6 mb-4">
+
+                    <div class="card border-primary h-100">
+
+                        <div class="card-body">
+
+                            <h5 class="text-primary">
+                                👨‍🏫 Instructor
+                            </h5>
+
+                            <hr />
+
+                            <h4>
+                                @Model.Instructor
+                            </h4>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 mb-4">
+
+                    <div class="card border-success h-100">
+
+                        <div class="card-body">
+
+                            <h5 class="text-success">
+                                📅 Semester
+                            </h5>
+
+                            <hr />
+
+                            <h4>
+                                @Model.Semester
+                            </h4>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="card mt-3">
+
+                <div class="card-header">
+
+                    <strong>
+                        📝 Course Description
+                    </strong>
+
+                </div>
+
+                <div class="card-body">
+
+                    @if (string.IsNullOrWhiteSpace(Model.Description))
+                    {
+                        <span class="text-muted">
+                            No description available.
+                        </span>
+                    }
+                    else
+                    {
+                        @Model.Description
+                    }
+
+                </div>
+
+            </div>
+
+            <div class="mt-4 d-flex justify-content-between">
+
+                <a asp-action="Index"
+                   class="btn btn-secondary btn-lg">
+
+                    ← Back
+
+                </a>
+
+                <a asp-action="Edit"
+                   asp-route-id="@Model.Id"
+                   class="btn btn-warning btn-lg">
+
+                    ✏ Edit Course
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

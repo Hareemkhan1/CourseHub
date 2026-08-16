@@ -1,0 +1,94 @@
+@model CourseHub.Models.Course
+
+@{
+    ViewData["Title"] = "Delete Course";
+}
+
+<div class="container mt-4 fade-up">
+
+    <div class="card shadow-lg border-danger">
+
+        <div class="card-header bg-danger text-white">
+
+            <h2 class="mb-0">
+                🗑 Delete Course
+            </h2>
+
+        </div>
+
+        <div class="card-body">
+
+            <div class="text-center mb-4">
+
+                <div style="font-size:70px;">
+                    ⚠️
+                </div>
+
+                <h3 class="text-danger">
+                    Are you sure?
+                </h3>
+
+                <p class="text-muted">
+                    This action cannot be undone.
+                </p>
+
+            </div>
+
+            <table class="table table-bordered">
+
+                <tr>
+                    <th width="200">Course Code</th>
+                    <td>@Model.CourseCode</td>
+                </tr>
+
+                <tr>
+                    <th>Course Name</th>
+                    <td>@Model.CourseName</td>
+                </tr>
+
+                <tr>
+                    <th>Instructor</th>
+                    <td>@Model.Instructor</td>
+                </tr>
+
+                <tr>
+                    <th>Semester</th>
+                    <td>@Model.Semester</td>
+                </tr>
+
+                <tr>
+                    <th>Description</th>
+                    <td>@Model.Description</td>
+                </tr>
+
+            </table>
+
+            <form asp-action="Delete">
+
+                <input type="hidden" asp-for="Id" />
+
+                <div class="d-flex justify-content-between mt-4">
+
+                    <a asp-action="Index"
+                       class="btn btn-secondary btn-lg">
+
+                        ← Cancel
+
+                    </a>
+
+                    <button type="submit"
+                            class="btn btn-danger btn-lg">
+
+                        🗑 Delete Course
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
